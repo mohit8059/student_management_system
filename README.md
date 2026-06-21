@@ -1,4 +1,4 @@
-![Student Management System Screenshot](images/student_management_system.png)
+![Student Management System](images/student_management_system.png)
 # Student Management System
 
 A desktop-based Student Management System built using **Python, Tkinter, MySQL, and OOP concepts**.  
